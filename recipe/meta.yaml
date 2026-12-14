@@ -3,7 +3,7 @@
 
 package:
   name: r-laeken
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 60495f494f2a41b2ca94e11e3d0224843b7282cf8b2a859dbf6077a3bc97e80b
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
